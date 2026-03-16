@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Black rounded square background -->
+  <rect width="512" height="512" rx="64" fill="#111111" />
+  
+  <!-- White calendar page body -->
+  <rect x="120" y="160" width="272" height="232" rx="16" fill="#FFFFFF" />
+  
+  <!-- Black header bar on calendar -->
+  <path d="M 120 176 A 16 16 0 0 1 136 160 L 376 160 A 16 16 0 0 1 392 176 L 392 230 L 120 230 Z" fill="#111111" />
+  
+  <!-- "173" Text in white Georgia serif -->
+  <text x="256" y="214" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#FFFFFF" text-anchor="middle">173</text>
+  
+  <!-- 5 spiral holes -->
+  <circle cx="160" cy="160" r="10" fill="#111111" />
+  <circle cx="208" cy="160" r="10" fill="#111111" />
+  <circle cx="256" cy="160" r="10" fill="#111111" />
+  <circle cx="304" cy="160" r="10" fill="#111111" />
+  <circle cx="352" cy="160" r="10" fill="#111111" />
+
+  <!-- 3x3 Grid of alternating black/light gray rounded squares -->
+  <!-- Row 1 -->
+  <rect x="160" y="250" width="32" height="32" rx="6" fill="#111111" />
+  <rect x="220" y="250" width="32" height="32" rx="6" fill="#E8E8E8" />
+  <rect x="280" y="250" width="32" height="32" rx="6" fill="#111111" />
+  
+  <!-- Row 2 -->
+  <rect x="160" y="296" width="32" height="32" rx="6" fill="#E8E8E8" />
+  <rect x="220" y="296" width="32" height="32" rx="6" fill="#111111" />
+  <rect x="280" y="296" width="32" height="32" rx="6" fill="#E8E8E8" />
+
+  <!-- Row 3 -->
+  <rect x="160" y="342" width="32" height="32" rx="6" fill="#111111" />
+  <rect x="220" y="342" width="32" height="32" rx="6" fill="#E8E8E8" />
+  <rect x="280" y="342" width="32" height="32" rx="6" fill="#111111" />
+
+  <!-- Filled black circle with white checkmark badge in bottom right overlap -->
+  <circle cx="400" cy="400" r="48" fill="#111111" />
+  <!-- White border around the badge to separate it from dark back -->
+  <circle cx="400" cy="400" r="46" fill="none" stroke="#FFFFFF" stroke-width="6" />
+  <!-- White checkmark -->
+  <path d="M 376 400 L 392 416 L 424 384" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
